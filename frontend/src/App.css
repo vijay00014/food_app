@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFFDE7; /* Creamy white */
+  color: #8D6E63; /* Soft brown */
+}
+
+h1, h2, h3 {
+  color: #FFB300; /* Golden yellow */
+}
+
+button {
+  cursor: pointer;
+}
